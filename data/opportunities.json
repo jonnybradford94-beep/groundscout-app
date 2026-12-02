@@ -489,5 +489,29 @@
     "url": "https://www.find-tender.service.gov.uk/Notice/088535-2026",
     "ocid": "ocds-h6vhtk-03fa93",
     "source": "Find a Tender"
+  },
+  {
+    "id": "etni-auto-190c6a80017ede4e4e12",
+    "title": "01 Dec Newry Mourne and Down District Council. CA18765 - RFQ2026/52 - NMANDD NMANDD PEACEPLUS 3.5 Neurodiverse Festival",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-01T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6883955",
+    "source": "eTendersNI news"
+  },
+  {
+    "id": "etni-auto-ad963fd59b5bb40e4a51",
+    "title": "01 Dec Lough Neagh Partnership - Construction of a reinforced unpaved access road, turning head and cattle holding area at Killycolpy Nature Reserve",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Northern Ireland-wide",
+    "buyer": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6883687",
+    "source": "eTendersNI news"
   }
 ]
