@@ -51,6 +51,18 @@
     "source": "eTendersNI news"
   },
   {
+    "id": "etni-auto-89afcdde9a0d485cea47",
+    "title": "02 Dec Lough Neagh Partnership - Construction of a reinforced unpaved access road, turning head and cattle holding area at Killycolpy Nature Reserve",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Northern Ireland-wide",
+    "buyer": "",
+    "published": "2026-12-02T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6886933",
+    "source": "eTendersNI news"
+  },
+  {
     "id": "etni-auto-91773c3cfead6064af76",
     "title": "02 Nov BirdWatch Ireland - PeacePlus Nature P00419 - Magheragallon Predator Fence Removal and Installation",
     "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
@@ -241,6 +253,18 @@
     "deadline": null,
     "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6873239",
     "source": "eTendersNI news"
+  },
+  {
+    "id": "etni-auto-5b5a649518ece0473936",
+    "title": "Appointment of a Contractor to Service all Facility CCTV systems throughout the Newry Mourne and Down Council Estate",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-02T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedContractNotice.do?resourceId=6886203&documentId=6886377&noticeType=4&extId=0a9a1f19-e289-4277-a678-436b1be4db57&lang=en&noticeId=6886246&isNational=false",
+    "source": "eTendersNI"
   },
   {
     "id": "etni-habitat-truxor-20261007",
@@ -513,29 +537,5 @@
     "url": "https://www.find-tender.service.gov.uk/Notice/088535-2026",
     "ocid": "ocds-h6vhtk-03fa93",
     "source": "Find a Tender"
-  },
-  {
-    "id": "etni-auto-5b5a649518ece0473936",
-    "title": "Appointment of a Contractor to Service all Facility CCTV systems throughout the Newry Mourne and Down Council Estate",
-    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-12-02T00:00:00+00:00",
-    "deadline": null,
-    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedContractNotice.do?resourceId=6886203&documentId=6886377&noticeType=4&extId=0a9a1f19-e289-4277-a678-436b1be4db57&lang=en&noticeId=6886246&isNational=false",
-    "source": "eTendersNI"
-  },
-  {
-    "id": "etni-auto-89afcdde9a0d485cea47",
-    "title": "02 Dec Lough Neagh Partnership - Construction of a reinforced unpaved access road, turning head and cattle holding area at Killycolpy Nature Reserve",
-    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
-    "category": "tender",
-    "area": "Northern Ireland-wide",
-    "buyer": "",
-    "published": "2026-12-02T00:00:00+00:00",
-    "deadline": null,
-    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6886933",
-    "source": "eTendersNI news"
   }
 ]
