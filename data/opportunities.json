@@ -87,6 +87,18 @@
     "source": "eTendersNI news"
   },
   {
+    "id": "etni-auto-88822d44c03a915949d6",
+    "title": "04 Dec Newry Mourne and Down District Council - CA18780 RFQ: 2026/53 RETENDER - Supply and Installation of steel post and wire Fencing PEACEPLUS PEAT+",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-04T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6892338",
+    "source": "eTendersNI news"
+  },
+  {
     "id": "etni-auto-18995e6d8129c6e5623d",
     "title": "06 Oct National Trust-NI- Skernaghan Point – Woodland Creation",
     "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
@@ -278,18 +290,6 @@
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do",
     "source": "eTendersNI",
     "status": "Deadline unverified"
-  },
-  {
-    "id": "nmd-itt-58-2026",
-    "title": "ITT 58/2026 — PEACEPLUS Progressive Conflict Resolution Programme",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-09-07T12:00:00Z",
-    "deadline": null,
-    "description": "Published council opportunity. Closing date not verified; check the original eTendersNI notice and MultiQuote before bidding.",
-    "url": "https://etendersni.gov.uk/epps/home.do?itemid=12",
-    "source": "eTendersNI / MultiQuote"
   },
   {
     "id": "etni-auto-bbca948636839605592a",
@@ -537,17 +537,5 @@
     "url": "https://www.find-tender.service.gov.uk/Notice/088535-2026",
     "ocid": "ocds-h6vhtk-03fa93",
     "source": "Find a Tender"
-  },
-  {
-    "id": "etni-auto-88822d44c03a915949d6",
-    "title": "04 Dec Newry Mourne and Down District Council - CA18780 RFQ: 2026/53 RETENDER - Supply and Installation of steel post and wire Fencing PEACEPLUS PEAT+",
-    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-12-04T00:00:00+00:00",
-    "deadline": null,
-    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6892338",
-    "source": "eTendersNI news"
   }
 ]
