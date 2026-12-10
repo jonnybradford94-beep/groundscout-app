@@ -354,18 +354,6 @@
     "status": "Deadline unverified"
   },
   {
-    "id": "etni-nihe-adaptations-20260911",
-    "title": "P1366 - Major Adaptations for persons with a disability (MAPD) Construction Works - South Region",
-    "area": "Northern Ireland-wide",
-    "buyer": "Northern Ireland Housing Executive",
-    "published": "2026-09-11T12:00:00Z",
-    "category": "tender",
-    "deadline": null,
-    "description": "Published procurement notice. Deadline not independently verified; check portal before bidding.",
-    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3105&orgGroupId=3138",
-    "source": "eTendersNI"
-  },
-  {
     "id": "etni-peatlands-crossbane-20261009",
     "title": "Peatlands Restoration - Supply and installation of Perimeter Fencing, Native Hedgerow and Cattle Drinkers for Crossbane Lough ASSI supported by PEACEPLUS PEAT+",
     "description": "Published NI procurement notice. Tender closing date has not been verified; check the source before bidding.",
@@ -377,18 +365,6 @@
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do",
     "source": "eTendersNI",
     "status": "Deadline unverified"
-  },
-  {
-    "id": "etni-nihe-response-20260911",
-    "title": "RESPONSE MAINTENANCE AND IMPROVEMENT WORKS",
-    "area": "Northern Ireland-wide",
-    "buyer": "Northern Ireland Housing Executive",
-    "published": "2026-09-11T12:00:00Z",
-    "category": "tender",
-    "deadline": null,
-    "description": "Published procurement notice. Deadline not independently verified; check portal before bidding.",
-    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3105&orgGroupId=3138",
-    "source": "eTendersNI"
   },
   {
     "id": "nmd-rfq-2026-36",
@@ -463,6 +439,19 @@
     "url": "https://www.find-tender.service.gov.uk/Notice/088331-2026",
     "ocid": "ocds-h6vhtk-02da74",
     "source": "Find a Tender"
+  },
+  {
+    "id": "116999-2026",
+    "title": "PRN25003 Clonaver Drive Belfast 2025",
+    "description": "Choice Housing is placing this voluntary transparency notice to alert economic operators of its intention to modify the value of this contract to facilitate development of ancillary lands in its ownership.  This will entail demolition, site clearance and construction works to provide a further ten apartments for social housing provision in addition to the twenty apartments for social housing provision currently being developed under the existing works contract.   Planning Permission (Ref: LA04/2023/2709/F) for thirty apartments was granted on 15th November 2024.  This proposed modification is issued in accordance with Regulations 72(1)(b) and 72(1)(c) of the Public Contracts Regulations 2015.",
+    "category": "award",
+    "area": "Belfast",
+    "buyer": "CHOICE HOUSING IRELAND LIMITED",
+    "published": "2026-12-10T11:38:08Z",
+    "deadline": null,
+    "url": "https://www.find-tender.service.gov.uk/Notice/116999-2026",
+    "source": "Find a Tender",
+    "ocid": "ocds-h6vhtk-07cf3d"
   },
   {
     "id": "etni-abcc-river-20260925",
