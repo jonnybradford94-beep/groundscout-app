@@ -416,6 +416,19 @@
     "status": "Deadline unverified"
   },
   {
+    "id": "121591-2026",
+    "title": "CONTRACT FOR MAINTENANCE AND IMPROVEMENT WORKS MID AND EAST ANTRIM",
+    "description": "This requirement is for response maintenance and improvement works. This includes, inter alia: responsive and emergency repairs on a 24/7/365(6) basis to occupied and void properties, pest control services, commercial, fire safety and civil engineering works. Scope also includes for ad hoc demolition work and installation of bathrooms, kitchens and rewiring.",
+    "category": "award",
+    "area": "Northern Ireland-wide",
+    "buyer": "Northern Ireland Housing Executive",
+    "published": "2026-12-22T15:54:36Z",
+    "deadline": null,
+    "url": "https://www.find-tender.service.gov.uk/Notice/121591-2026",
+    "source": "Find a Tender",
+    "ocid": "ocds-h6vhtk-07d951"
+  },
+  {
     "id": "116999-2026",
     "title": "PRN25003 Clonaver Drive Belfast 2025",
     "description": "Choice Housing is placing this voluntary transparency notice to alert economic operators of its intention to modify the value of this contract to facilitate development of ancillary lands in its ownership.  This will entail demolition, site clearance and construction works to provide a further ten apartments for social housing provision in addition to the twenty apartments for social housing provision currently being developed under the existing works contract.   Planning Permission (Ref: LA04/2023/2709/F) for thirty apartments was granted on 15th November 2024.  This proposed modification is issued in accordance with Regulations 72(1)(b) and 72(1)(c) of the Public Contracts Regulations 2015.",
@@ -463,5 +476,17 @@
     "description": "Published award/details notice; potential contractor lead, not an invitation to tender. Check original notice.",
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3910&orgGroupId=4440",
     "source": "eTendersNI"
+  },
+  {
+    "id": "etni-auto-d17bd389f0908d98e861",
+    "title": "22 Dec Newry Mourne and Down District Council in partnership with Louth County Council: Tender for ‘Carlingford Lough Visitor Enhancement Project’ - eTenders ID: 9712925",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-22T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6924895",
+    "source": "eTendersNI news"
   }
 ]
