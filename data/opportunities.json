@@ -231,6 +231,18 @@
     "source": "eTendersNI news"
   },
   {
+    "id": "etni-auto-d17bd389f0908d98e861",
+    "title": "22 Dec Newry Mourne and Down District Council in partnership with Louth County Council: Tender for ‘Carlingford Lough Visitor Enhancement Project’ - eTenders ID: 9712925",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-22T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6924895",
+    "source": "eTendersNI news"
+  },
+  {
     "id": "etni-auto-5e44a1f097f54b3ea639",
     "title": "22 Oct Defence Infrastructure Organisation (DIO) - The Supply of Electricity to MOD sites in Northern Ireland",
     "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
@@ -476,17 +488,5 @@
     "description": "Published award/details notice; potential contractor lead, not an invitation to tender. Check original notice.",
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3910&orgGroupId=4440",
     "source": "eTendersNI"
-  },
-  {
-    "id": "etni-auto-d17bd389f0908d98e861",
-    "title": "22 Dec Newry Mourne and Down District Council in partnership with Louth County Council: Tender for ‘Carlingford Lough Visitor Enhancement Project’ - eTenders ID: 9712925",
-    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-12-22T00:00:00+00:00",
-    "deadline": null,
-    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6924895",
-    "source": "eTendersNI news"
   }
 ]
