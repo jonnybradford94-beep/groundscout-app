@@ -328,18 +328,6 @@
     "source": "eTendersNI"
   },
   {
-    "id": "etni-housing-responsive-20261001",
-    "title": "Measured Term Contract for Responsive Maintenance, Minor Adaptations, Void Property Works and Emergency Works",
-    "area": "Northern Ireland-wide",
-    "buyer": "Housing procurement authority (verify on source)",
-    "published": "2026-10-01T12:00:00Z",
-    "category": "tender",
-    "deadline": null,
-    "description": "Published procurement notice. Deadline not independently verified; check portal before bidding.",
-    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=16894&orgGroupId=34148",
-    "source": "eTendersNI"
-  },
-  {
     "id": "etni-woodland-skernaghan-20261006",
     "title": "National Trust-NI - Skernaghan Point – Woodland Creation",
     "description": "Published NI procurement notice. Tender closing date has not been verified; check the source before bidding.",
@@ -377,18 +365,6 @@
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do",
     "source": "eTendersNI",
     "status": "Deadline unverified"
-  },
-  {
-    "id": "nmd-rfq-2026-38",
-    "title": "RFQ 2026/38 — PEACEPLUS Thriving Together: Shared History and Culture Programme, Hanna's Close",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-10-01T12:00:00Z",
-    "deadline": null,
-    "description": "Published council opportunity. Closing date not verified; check the original eTendersNI notice and MultiQuote before bidding.",
-    "url": "https://etendersni.gov.uk/epps/viewInfo.do?entryId=6763423&sec=newItems",
-    "source": "eTendersNI / MultiQuote"
   },
   {
     "id": "etni-nihe-firedoors-20261007",
