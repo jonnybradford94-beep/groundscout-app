@@ -379,18 +379,6 @@
     "source": "eTendersNI"
   },
   {
-    "id": "etni-niwater-hydro-20261002",
-    "title": "T164 – Hydro Turbine Maintenance",
-    "area": "Northern Ireland-wide",
-    "buyer": "Northern Ireland Water",
-    "published": "2026-10-02T12:00:00Z",
-    "category": "tender",
-    "deadline": null,
-    "description": "Published procurement notice. Deadline not independently verified; check portal before bidding.",
-    "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=2992&orgGroupId=3013",
-    "source": "eTendersNI"
-  },
-  {
     "id": "etni-winter-gritting-20261008",
     "title": "TENDER FOR WINTER GRITTING AND SNOW CLEARANCE",
     "description": "Published NI procurement notice. Tender closing date has not been verified; check the source before bidding.",
@@ -440,5 +428,17 @@
     "description": "Published award/details notice; potential contractor lead, not an invitation to tender. Check original notice.",
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3910&orgGroupId=4440",
     "source": "eTendersNI"
+  },
+  {
+    "id": "etni-auto-a33853a8d0358f859373",
+    "title": "30 Dec Newry Mourne and Down District Council. RFQ2026/54 - NMANDD PEACEPLUS - Food Hygiene Allergen Awareness Training",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-30T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6930912",
+    "source": "eTendersNI news"
   }
 ]
