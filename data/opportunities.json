@@ -279,6 +279,18 @@
     "source": "eTendersNI news"
   },
   {
+    "id": "etni-auto-a33853a8d0358f859373",
+    "title": "30 Dec Newry Mourne and Down District Council. RFQ2026/54 - NMANDD PEACEPLUS - Food Hygiene Allergen Awareness Training",
+    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
+    "category": "tender",
+    "area": "Newry, Mourne and Down",
+    "buyer": "Newry, Mourne and Down District Council",
+    "published": "2026-12-30T00:00:00+00:00",
+    "deadline": null,
+    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6930912",
+    "source": "eTendersNI news"
+  },
+  {
     "id": "etni-auto-5b5a649518ece0473936",
     "title": "Appointment of a Contractor to Service all Facility CCTV systems throughout the Newry Mourne and Down Council Estate",
     "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
@@ -428,17 +440,5 @@
     "description": "Published award/details notice; potential contractor lead, not an invitation to tender. Check original notice.",
     "url": "https://etendersni.gov.uk/epps/notices/viewPublishedNotices.do?authorityId=3910&orgGroupId=4440",
     "source": "eTendersNI"
-  },
-  {
-    "id": "etni-auto-a33853a8d0358f859373",
-    "title": "30 Dec Newry Mourne and Down District Council. RFQ2026/54 - NMANDD PEACEPLUS - Food Hygiene Allergen Awareness Training",
-    "description": "Published procurement notice. Closing date not independently verified; check the source before bidding.",
-    "category": "tender",
-    "area": "Newry, Mourne and Down",
-    "buyer": "Newry, Mourne and Down District Council",
-    "published": "2026-12-30T00:00:00+00:00",
-    "deadline": null,
-    "url": "https://etendersni.gov.uk/epps/viewInfo.do?sec=newItems&entryId=6930912",
-    "source": "eTendersNI news"
   }
 ]
